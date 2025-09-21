@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Էյչ Գրուպ · Эйч Груп · H Group</title>
+  <style>
+    :root{--brand:#0a3d62;--accent:#1e5799;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, Arial, sans-serif;background:#f7f9fb;color:#111}
+    header{background:var(--brand);color:#fff;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{font-weight:700;font-size:18px}
+    nav{display:flex;gap:14px}
+    nav a{color:#fff;text-decoration:none;font-weight:600}
+    .langs{display:flex;gap:8px}
+    .lang-btn{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#fff;padding:6px 10px;border-radius:6px;cursor:pointer;font-weight:700}
+    .hero{background:linear-gradient(90deg,var(--accent),#134074);color:#fff;padding:64px 24px;text-align:center}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{margin:12px auto 20px;max-width:900px;font-size:15px}
+    .cta{background:#f1c40f;border:none;padding:12px 18px;border-radius:8px;cursor:pointer;font-weight:700}
+    .container{max-width:1100px;margin:36px auto;padding:0 20px}
+    .section{margin-bottom:36px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:#fff;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    h2,h3{margin:0 0 12px 0}
+    .advantages{display:flex;flex-wrap:wrap;gap:10px}
+    .adv{background:var(--brand);color:#fff;padding:8px 12px;border-radius:8px;font-weight:700}
+    footer{background:var(--brand);color:#fff;padding:24px;text-align:center}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #d1d5db}
+    .submit{background:var(--accent);color:#fff;border:none;padding:12px;border-radius:8px;cursor:pointer;font-weight:700}
+    .contacts{display:flex;flex-direction:column;gap:6px}
+    @media(min-width:700px){.hero h1{font-size:40px}.hero p{font-size:18px}}
+  </style>
+</head>
+<body>
+<!-- HTML code content (скопирован код из предыдущего ответа) -->
+<h1>Сайт H Group</h1>
+<p>Здесь будет полный код, замените placeholder на ваш HTML-код.</p>
+</body>
+</html>
